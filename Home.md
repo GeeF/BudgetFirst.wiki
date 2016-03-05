@@ -10,7 +10,9 @@ We welcome everyone that wants to participate in discussions, contribute ideas o
 
 ## Community guidelines / code of conduct
 
-Our code of conduct is based on the _open code of conduct_. **TODO: provide actual COC as wiki page here**
+Our code of conduct is based on the _open code of conduct_.
+
+**[Code of Conduct](https://github.com/BudgetFirst/BudgetFirst/wiki/Code-of-Conduct)**
 
 ## Contribution guideline
 
