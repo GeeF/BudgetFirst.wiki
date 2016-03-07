@@ -16,10 +16,11 @@ Our code of conduct is based on the _open code of conduct_.
 
 ## Contribution guideline
 
-Before contributing any code or documents to this project, please fill out our contributor license agreement.
+Before contributing any code or documents to this project, please fill out our contributor license agreement (CLA).
 We have decided to use a CLA because we want to release an iOS application at some point. Having all the necessary copyright handled before we get to that step will save us all a lot of trouble.
 
-**TODO: provide actual CLA (which will link back here)**
+The CLA signing/acceptance process is automated. Before a pull request is accepted, you'll have to accept the CLA. You'll only have to do this once on the first pull request, afterwards we'll know that you've signed it. If the CLA should change for any reason, you will be asked to sign it again.
+For reference: [Our CLA as of March 7th, 2016](https://gist.github.com/urbanhusky/6afba4bba8490b0c9de3)
 
 ## Code standards
 
